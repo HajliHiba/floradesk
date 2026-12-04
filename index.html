@@ -11,7 +11,6 @@
         <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <h1 class="text-2xl font-bold tracking-tight flex items-center gap-2">FloraDesk</h1>
-          <p class="text-emerald-100 text-sm">Gestion d'inventaire &amp; météo agricole</p>
         </div>
         <button
             id="btn-open-modal"
@@ -28,28 +27,25 @@
                     <p class="text-sm font-medium text-slate-500">Références en stock</p>
                     <p id="kpi-references" class="text-3xl font-bold text-slate-900 mt-1">0</p>
                 </div>
-                <span class="text-3xl bg-emerald-50 p-3 rounded-lg" aria-hidden="true">🌱</span>
             </article>
             <article class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-between">
                 <div>
                     <p class="text-sm font-medium text-slate-500">Quantité totale</p>
                     <p id="kpi-units" class="text-3xl font-bold text-slate-900 mt-1">0</p>
                 </div>
-                <span class="text-3xl bg-blue-50 p-3 rounded-lg" aria-hidden="true">📦</span>
             </article>
             <article class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex items-center justify-between">
                 <div>
                     <p class="text-sm font-medium text-slate-500">Valeur financière</p>
                     <p id="kpi-value" class="text-3xl font-bold text-emerald-700 mt-1">0 DH</p>
                 </div>
-                <span class="text-3xl bg-amber-50 p-3 rounded-lg" aria-hidden="true">💰</span>
             </article>
         </section>
         <section aria-label="Météo de la pépinière" class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
             <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
                 <div class="space-y-2">
                     <h2 class="text-lg font-bold text-slate-800 flex items-center gap-2">
-                        <span aria-hidden="true">🌤️</span> Météo Agricole en Direct
+                        <span aria-hidden="true"></span> Météo Agricole en Direct
                     </h2>
                     <form id="weather-form" class="flex flex-wrap items-end gap-2">
                         <div>
@@ -99,7 +95,7 @@
             <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div>
                     <label for="search-input" class="block text-xs font-medium text-slate-600 mb-1">Rechercher une plante</label>
-                    <input type="text" id="search-input" placeholder="Nom commun ou scientifique..." class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"/>
+                    <input type="search" id="search-input" placeholder="Nom commun ou scientifique..." class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"/>
                 </div>
                 <div>
                     <label for="category-filter" class="block text-xs font-medium text-slate-600 mb-1">Filtrer par catégorie</label>
@@ -109,6 +105,7 @@
                         <option value="Aromatique">Aromatique</option>
                         <option value="Arbre fruitier">Arbre fruitier</option>
                         <option value="Succulente">Succulente</option>
+                        <option value="Plante ornementale">Plante ornementale</option>
                     </select>
                 </div>
                 <div>
@@ -125,7 +122,6 @@
                 </div>
             </div>
             <div id="empty-state" class="hidden bg-white p-10 rounded-xl border border-dashed border-slate-300 text-center space-y-2">
-                <p class="text-4xl" aria-hidden="true">🪴</p>
                 <h3 class="text-lg font-semibold text-slate-800">Aucune plante trouvée</h3>
                 <p class="text-sm text-slate-500">Modifiez vos critères de recherche ou ajoutez une nouvelle plante au stock.</p>
             </div>
@@ -163,6 +159,7 @@
                                 <option value="Aromatique">Aromatique</option>
                                 <option value="Arbre fruitier">Arbre fruitier</option>
                                 <option value="Succulente">Succulente</option>
+                                <option value="Plante ornementale">Plante ornementale</option>
                             </select>
                             <p id="error-category" class="text-xs text-red-600 mt-1 hidden"></p>
                         </div>
@@ -171,8 +168,9 @@
                             <label for="plant-exposure" class="block text-sm font-medium text-slate-700 mb-1">Exposition *</label>
                             <select id="plant-exposure" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
                                 <option value="">-- Choisir --</option>
-                                <option value="Soleil">Soleil</option>
+                                <option value="Plein soleil">Plein soleil</option>
                                 <option value="Mi-ombre">Mi-ombre</option>
+                                <option value="Lumière indirecte">Lumière indirecte</option>
                                 <option value="Ombre">Ombre</option>
                             </select>
                             <p id="error-exposure" class="text-xs text-red-600 mt-1 hidden"></p>
