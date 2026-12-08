@@ -49,22 +49,8 @@
                     </h2>
                     <form id="weather-form" class="flex flex-wrap items-end gap-2">
                         <div>
-                            <label for="city-select" class="block text-xs font-medium text-slate-600 mb-1">Villes rapides</label>
-                            <select id="city-select" class="border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                                <option value="Safi">Safi</option>
-                                <option value="Rabat">Rabat</option>
-                                <option value="Casablanca">Casablanca</option>
-                                <option value="Marrakech">Marrakech</option>
-                                <option value="Agadir">Agadir</option>
-                                <option value="Meknès">Meknès</option>
-                                <option value="Nador">Nador</option>
-                                <option value="Youssoufia">Youssoufia</option>
-                            </select>
-                        </div>
-
-                        <div>
-                            <label for="city-input" class="block text-xs font-medium text-slate-600 mb-1">Ou rechercher une ville</label>
-                                <input type="text" id="city-input" placeholder="Ex: Fès, Tanger..." class="border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"/>
+                            <label for="city-input" class="block text-xs font-medium text-slate-600 mb-1">Rechercher une ville</label>
+                            <input type="text" id="city-input" placeholder="Ex: Fès, Tanger..." class="border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"/>
                         </div>
 
                         <button type="submit" class="bg-slate-800 hover:bg-slate-700 text-white text-sm font-medium px-4 py-2 rounded-lg transition cursor-pointer">Actualiser</button>
@@ -210,6 +196,7 @@
         </div>
     </main>
     <script type="module" src="./app.js"></script>
+    <script type="module" src="./meteo.js"></script>
     
 </body>
 </html>
